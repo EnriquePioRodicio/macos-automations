@@ -6,11 +6,11 @@
 	<dict>
 		<key>Resources/ApplicationStub.icns</key>
 		<data>
-		RYTqh+7iocnEIV8iTs9EgJjEkO4=
+		KRABYRjqniV+RHksKm/Cwp/rBjc=
 		</data>
 		<key>Resources/Assets.car</key>
 		<data>
-		2K+GckNeJsYg0mnsAcuXvxZKJXE=
+		b88VvKtLoi5SyjjgY5db2vF58Tg=
 		</data>
 		<key>Resources/InfoPlist.loctable</key>
 		<data>
@@ -23,22 +23,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			RYTqh+7iocnEIV8iTs9EgJjEkO4=
+			KRABYRjqniV+RHksKm/Cwp/rBjc=
 			</data>
 			<key>hash2</key>
 			<data>
-			odOqeBevxysHIbR5V5qgZz11qTuV9cL5jKaIcUw3R0I=
+			XZazMZ2bZ2qWGxbxoiDRlmRjg5X5TsklYcRHMnNHifU=
 			</data>
 		</dict>
 		<key>Resources/Assets.car</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			2K+GckNeJsYg0mnsAcuXvxZKJXE=
+			b88VvKtLoi5SyjjgY5db2vF58Tg=
 			</data>
 			<key>hash2</key>
 			<data>
-			gYa4GKjsB/mfON5K7obf9w2L4udLpdakQDZ1A65V+WA=
+			y/PHc2ekZXiSyk6bcNS9DNyy9pZfBaq7RgHPenJZVrg=
 			</data>
 		</dict>
 		<key>Resources/InfoPlist.loctable</key>
@@ -56,10 +56,10 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			+j9uwWjhseKqp0IwWO7wN0ReB+U=
+			dFysM7/hg6PogTEYRAQLL8qDwJU=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"9c10049ae5507c88aaa2d41bb150674be3ba01c1" or cdhash H"fa3f6ec168e1b1e2aaa7423058eef037445e07e5"</string>
+			<string>cdhash H"745cac33bfe183a3e881311844040b2fca83c095"</string>
 		</dict>
 	</dict>
 	<key>rules</key>
